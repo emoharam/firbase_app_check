@@ -1,0 +1,86 @@
+{
+  "project_info": {
+    "project_number": "468186357210",
+    "project_id": "egyconskwt-a4d40",
+    "storage_bucket": "egyconskwt-a4d40.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:468186357210:android:ac83901323c508d7e7f4e3",
+        "android_client_info": {
+          "package_name": "com.approck.egyptian_consulate"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "468186357210-03ckd0okds0rmj8omqnd4lgnqlbbienr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.approck.egyptian_consulate",
+            "certificate_hash": "4f4d83114f4fecbcb2120f34aa08c8585e02b7f6"
+          }
+        },
+        {
+          "client_id": "468186357210-39q2tdh45db92ldd94722bu3rlcona6t.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.approck.egyptian_consulate",
+            "certificate_hash": "71401175c0c8b679a38b23d36880ada3a13c137f"
+          }
+        },
+        {
+          "client_id": "468186357210-bkuv9jrbevmrrh26deucbg8r482n2jcl.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.approck.egyptian_consulate",
+            "certificate_hash": "cddababb4970362db743a4040db325fdb8ec9785"
+          }
+        },
+        {
+          "client_id": "468186357210-o1tnucka0n8taran2ov2as79t1r53ebu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.approck.egyptian_consulate",
+            "certificate_hash": "5453239d348e71367086942b0ea3768e3cee6bab"
+          }
+        },
+        {
+          "client_id": "468186357210-t8olod41q95tiepcr3jc4ta1tlam1rad.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.approck.egyptian_consulate",
+            "certificate_hash": "1f26d22a6ee6235ebec8ecf2b5e87de53a5144d1"
+          }
+        },
+        {
+          "client_id": "468186357210-mhecodicq5saci95co80dnkudp8734vp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-H-i4sUEZas87A8iyX65LTNZ8m5sOQmY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "468186357210-mhecodicq5saci95co80dnkudp8734vp.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "468186357210-gb5fblhm042fhe4bka9jr26t89rqlqbt.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.approck.egyptianConsulate"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
